@@ -1,0 +1,107 @@
+body {
+    background-color: #0b0c10;
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
+    color: white;
+}
+
+.mb::before,
+.hb::before,
+.wb::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: min(700px, 80vh);
+    filter: blur(50px) brightness(0.5);
+    transform: scale(1.2);
+    mask-image: linear-gradient(black 50%, transparent);
+    -webkit-mask-image: linear-gradient(black 50%, transparent);
+    z-index: -1;
+}
+
+.mb::before {
+    background: url("Images/michi2.jpg") center / cover;
+}
+
+.hb::before {
+    background: url("Images/huss1.jpg") center / cover;
+}
+
+.wb::before {
+    background: url("Images/wy1.jpg") center / cover;
+}
+
+section,
+.ms {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    width: min(100% - 2rem, 1280px);
+    margin: 0 auto;
+    padding: clamp(1rem, 3vw, 2.5rem) 0 4rem;
+    color: white;
+    position: relative;
+    transition: all 1s;
+    animation: moveInBottom 1s ease-out;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: clamp(1rem, 3vw, 2rem) 0;
+    color: white;
+    position: relative;
+    transition: all 1s;
+    animation: moveInBottom 1s ease-out;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: clamp(2.1rem, 6vw, 4.5rem);
+    line-height: 1.15;
+    margin: 0;
+}
+
+p {
+    font-size: clamp(1.05rem, 2.2vw, 1.6rem);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+    width: 100%;
+}
+
+.mi {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 1rem;
+    position: relative;
+    transition: transform 0.3s ease;
+    animation: moveInBottom 1s ease-out;
+}
+
+.mi:hover {
+    transform: translateY(-4px);
+}
+
+@keyframes moveInBottom {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
