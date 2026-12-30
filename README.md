@@ -1,0 +1,1 @@
+The basis of this website is a discord server that I am in and it talks about who we are, what we do, etc. This is my first ever website that I have created by myself because I was bored. Obviously this isn't the best but regardless I am proud of what I have done And I hope that I can keep improving on my coding skills. 
